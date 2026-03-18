@@ -1,1 +1,2 @@
-print("hello, world")
+print("sum of two ")
+a=input(int(""))
